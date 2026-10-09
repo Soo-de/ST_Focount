@@ -96,7 +96,7 @@ Fontların hepsi ücretsizdir (SIL Open Font License) ve Türkçe karakterleri e
 
 ## Logo
 
-- Dosyalar `logolar/` klasöründedir: `st-focount-logo-white.png` koyu, lacivert ve fotoğraf zemin için, `st-focount-logo-black.png` açık zemin için. İkisi de mevcut logo.jpeg'den çıkarılmış şeffaf PNG'dir (1155 px). Kulübün vektör (SVG, AI, PDF) dosyası bulunursa bunların yerine o kullanılır.
+- Dosyalar `logolar/` klasöründedir: `st-focount-logo-white.png` koyu, lacivert ve fotoğraf zemin için, `st-focount-logo-black.png` açık zemin için. İkisi de mevcut logo.jpeg'den çıkarılmış şeffaf PNG'dir (1155 px). Aynı adlı `.svg` dosyaları bu PNG'lerden çizilmiş vektör kopyadır: her boyutta keskin kalır, büyük baskı ve profil görseli için onları kullan. Kulübün asıl vektör (SVG, AI, PDF) dosyası bulunursa hepsinin yerine o kullanılır.
 - Logo yalnız beyaz ya da siyah olur. Maviye, kırmızıya ya da gradyana boyanmaz. Gölge, parıltı ve dış çizgi eklenmez. Oranı bozulmaz, döndürülmez, daire ya da rozet içine alınmaz.
 - **En küçük boyut:** 1080 px genişliğindeki postta 240 px, 1920 px slaytta 280 px. Füzenin dış çizgisi logonun 1/190'u kadar incedir. Bu boyutların altında çizgi kaybolur. Mevcut postlarda logo yaklaşık 150 px kullanılıyor, füze bu yüzden görünmüyor.
 - **Boşluk:** Logonun her yanında en az logo yüksekliğinin %20'si kadar boş alan bırakılır. Bu, uydu panelinin boyuna denk gelir.
