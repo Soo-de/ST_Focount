@@ -3,12 +3,12 @@ ST.Focount, Sakarya Üniversitesi Savunma Teknolojileri Focount Kulübü'nün g�
 ## Kısa kural seti
 
 1. Kulübün adı `ST.Focount` yazılır: boşluksuz, S ve T büyük, nokta bitişik. Tamamı büyük harf olan satırlarda (etiket, başlık) `ST.FOCOUNT` olur. Uzun hali: Savunma Teknolojileri Focount Kulübü.
-2. Zemin üç taneden biridir: `night` (koyu tema), `navy` (yarışma ve başarı), `paper` (açık tema). Saf siyah, gri ya da başka renk zemin yoktur.
+2. Zemin üç taneden biridir: `night` (koyu tema), `navy` (yarışma ve başarı), `paper` (açık tema). Saf siyah, gri ya da başka renk zemin yoktur. Kırmızı zemin yalnız 5. kuraldaki istisna kararıyla kullanılır.
 3. Renk paleti siyah, beyaz, mavi ve kırmızıdır. Her rengin her temada tek bir doğru tonu vardır (Renk bölümü). Başka renk eklenmez.
 4. Başlık `Saira Condensed`, metin `Saira`, duygu taşıyan kısa ifade `Pattaya` ile yazılır. Başka font kullanılmaz.
-5. Bir postta kırmızı en fazla bir yerde görünür ve mavi ile aynı başlık satırına girmez.
+5. Kırmızı az kullanılır ve yalnız vurgulanmak istenen bilgide görünür (saat, tarih, puan, sıralama). Bu bilgi birden fazla öğeye yayılabilir. Başlıkta mavi ile aynı satıra girmez. Bu varsayılan sınırdır; kırmızıyı daha geniş kullanmak (ör. kırmızı zemin) kimlik sorumlusunun o tasarıma özel kararıyla olur.
 6. Logo değiştirilmez: koyu zeminde beyaz, açık zeminde siyah. 1080 px genişliğindeki postta en az 240 px genişlikte kullanılır.
-7. Görsel olarak yalnız kulübün gerçek fotoğrafları kullanılır. Yapay zekâ ile üretilmiş görsel kullanılmaz.
+7. Görsel olarak kulübün gerçek fotoğrafları ya da paletle çizilmiş iki boyutlu, düz çizimler kullanılır. Yapay zekâ ile üretilmiş görsel kullanılmaz.
 8. Gradyan, cam efekti (glassmorphism), parıltı, gölge, emoji ve yuvarlak köşeli kart yığını yoktur.
 
 ## Renk
@@ -21,12 +21,12 @@ ST.Focount, Sakarya Üniversitesi Savunma Teknolojileri Focount Kulübü'nün g�
 | Lacivert | `navy` | `#001849` | İmza rengi: yarışma ve başarı zemini, açık temada blok |
 | Sinyal mavisi | `signal-blue` | `#009AF9` | Koyu ve lacivert zeminde mavi vurgu |
 | Derin mavi | `deep-blue` | `#0060C0` | Açık zeminde mavi vurgu |
-| Sinyal kırmızısı | `signal-red` | `#F5504A` | Koyu ve lacivert zeminde tek kırmızı vurgu |
-| Derin kırmızı | `deep-red` | `#C8202B` | Açık zeminde tek kırmızı vurgu, her temada kırmızı etiket dolgusu |
+| Sinyal kırmızısı | `signal-red` | `#F5504A` | Koyu ve lacivert zeminde kırmızı vurgu |
+| Derin kırmızı | `deep-red` | `#C8202B` | Açık zeminde kırmızı vurgu, her temada kırmızı etiket dolgusu, istisna kararıyla kırmızı zemin (üstünde beyaz metin) |
 
 Lacivert, sinyal mavisi ve sinyal kırmızısı kulübün mevcut Instagram postlarından ölçülerek alındı. Ekibin alıştığı renkler korundu, yalnızca tonları sabitlendi ve kurala bağlandı.
 
-**Oran.** Bir postun yaklaşık %80'i zemin ve metindir. Mavi en fazla %15, kırmızı en fazla %5 yer kaplar. Kırmızı postun tek en önemli bilgisidir (puan, sıralama, tarih). Mavi bir şeyi işaret eder (kategori, ikinci başlık satırı, çizgi).
+**Oran.** Bir postun yaklaşık %80'i zemin ve metindir. Mavi en fazla %15, kırmızı en fazla %5 yer kaplar (kırmızı zemin istisnası hariç). Kırmızı postun vurgulanmak istenen bilgisidir (saat, tarih, puan, sıralama); bu bilgi birden fazla öğeye yayılabilir. Mavi bir şeyi işaret eder (kategori, ikinci başlık satırı, çizgi).
 
 **Tek vurgu kuralı.** Bir başlık ya mavi ya kırmızı vurgu alır, ikisini birden almaz. Eski postlardaki "SANAYİDE ROBOTİK" (kırmızı) + "KATEGORİSİ'NDE" (mavi) dizilişi artık kullanılmaz.
 
@@ -122,9 +122,10 @@ Kutayan İHA, Zenith, Miras, TYZ ve Skyforce-F gibi takımlar kulübün altında
 
 ## Görsel ve ikon
 
-- Görsel olarak yalnız kulübün kendi fotoğrafları kullanılır: roketler, İHA'lar, robotlar, yarışma alanı, takım ve etkinlik kareleri. Stok fotoğraf ve yapay zekâ üretimi görsel (parlayan beyin, devre kartı, neon insan yüzü) kullanılmaz. Fotoğraf yoksa yalnızca renk ve yazıyla tasarlanır.
+- Görsel olarak yalnız kulübün kendi fotoğrafları kullanılır: roketler, İHA'lar, robotlar, yarışma alanı, takım ve etkinlik kareleri. Stok fotoğraf ve yapay zekâ üretimi görsel (parlayan beyin, devre kartı, neon insan yüzü) kullanılmaz. Fotoğraf yoksa renk ve yazıyla ya da çizimle tasarlanır.
+- **Çizim:** iki boyutlu ve düz renkli, yalnız paletten. Gradyan, gölge, doku ve 3B yoktur. Konu etkinliğin içeriğinden gelir (kahve, quiz, podyum, roket). Şekiller basit ve kalındır; yüz gerekiyorsa nokta göz ve çizgi ağız yeterlidir.
 - Fotoğraf kenardan kenara (tam tuval) ya da `radius-0` köşeli bir çerçeve içinde kullanılır. Eğik kesik, daire maske ve kolaj kullanılmaz.
-- İkon gerekirse tek bir set kullanılır: Lucide (lucide.dev), çizgi ikon, 2 px, tek renk (`text` ya da `accent-blue`). Dolu ve çizgi ikon karıştırılmaz. Emoji kullanılmaz.
+- İkon gerekirse tek bir set kullanılır: Lucide (lucide.dev), çizgi ikon, 2 px, tek renk (`text` ya da `accent-blue`). Dolu ve çizgi ikon karıştırılmaz. Çizimin parçası olan küçük şekiller (konum pini, onay kutusu) çizimle aynı dolu dili kullanır; o postta Lucide çizgi ikonla karıştırılmaz. Emoji kullanılmaz.
 - Hareketli içerikte (Reels, hikâye) yalnızca bir giriş hareketi olur, örneğin başlığın kayarak gelmesi. Yanıp sönme, nabız ve parıltı efekti kullanılmaz.
 
 ## Yapay zekâ görünümünden kaçınma
@@ -134,7 +135,7 @@ Yapay zekâ ile hazırlanan görsellerde sık görülen kalıplar ve bu kimlikte
 | Kalıp | Bu kimlikte |
 | --- | --- |
 | Her yerde gradyan | Yalnız fotoğraf perdesi (`scrim`); zeminler düz |
-| Gökkuşağı renkler | Yalnız palet; postta en fazla iki vurgu rengi, kırmızı tek yerde |
+| Gökkuşağı renkler | Yalnız palet; postta en fazla iki vurgu rengi, kırmızı yalnız vurgulanan bilgide |
 | Yanıp sönen rozet, parlayan nokta | Rozet yok; etiket düz, hareketsiz |
 | Sol kenarı renkli kart | Kutuların kenarı dört yandan eşit 2 px |
 | Emoji | Yok; ikon gerekiyorsa Lucide |
@@ -147,7 +148,7 @@ Yapay zekâ ile hazırlanan görsellerde sık görülen kalıplar ve bu kimlikte
 ## Paylaşmadan önce
 
 1. Zemin `night`, `navy` ya da `paper` mı, logo doğru renkte ve en az 240 px mi?
-2. Kırmızı tek yerde mi, başlıkta mavi ile aynı satırda değil mi?
+2. Kırmızı yalnız vurgulanmak istenen bilgide mi (ya da istisna kararı var mı), başlıkta mavi ile aynı satırda değil mi?
 3. Yalnız Saira, Saira Condensed ve Pattaya mı var, Pattaya doğru boyda mı (140 / 64 / 44), büyük harflerde İ ve I doğru mu?
 4. Logo, etiket, başlık ve alt şerit sabit yerlerinde ve 72 px kenara hizalı mı?
-5. Fotoğraf kulübün kendi fotoğrafı mı? Gradyan, gölge ya da emoji kalmış mı?
+5. Fotoğraf kulübün kendi fotoğrafı, çizim paletten ve iki boyutlu mu? Gradyan, gölge ya da emoji kalmış mı?

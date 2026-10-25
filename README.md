@@ -24,10 +24,12 @@ Sakarya Üniversitesi Savunma Teknolojileri Focount Kulübü'nün renkleri, yaz�
 1. Ad `ST.Focount` yazılır; tamamı büyük harf olan satırlarda `ST.FOCOUNT`.
 2. Zemin Gece `#0B0F16`, Lacivert `#001849` ya da Kâğıt `#F3F5F8`.
 3. Başlık Saira Condensed, metin Saira, duygu taşıyan kısa ifade Pattaya.
-4. Kırmızı postta tek yerde; başlıkta mavi ile aynı satıra girmez.
+4. Kırmızı yalnız vurgulanmak istenen bilgide; başlıkta mavi ile aynı satıra girmez. Kırmızı zemin gibi geniş kullanım istisna kararıyla.
 5. Logo yalnız beyaz ya da siyah, 1080 px'lik postta en az 240 px.
 
 Ayrıntılar: [`kimlik/README.md`](kimlik/README.md).
+
+Örnek tasarımlar: [`referans/`](referans/) klasöründe geçmiş etkinlik afişleri (ör. [Quiz Night, Ekim 2026](referans/2026-10-quiz-night/)).
 
 ## Lisanslar
 
